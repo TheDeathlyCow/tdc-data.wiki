@@ -12,6 +12,10 @@ For blocks:<br>
 ## Arguments
 
 `target`: Single entity. The target entity to test.
+<br><br>
 `pos`: Block position. The position of the block entity to test. 
+<br><br>
 `slot`: Item slot. The slot to check.
+<br><br>
 `item`: Item predicate. The item predicate to check against the item in the `slot`. 
+<br><br>
