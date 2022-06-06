@@ -6,14 +6,18 @@ The namespace / modid of this mod is `tdc-data`.
 
 # New Things
 
+## Item groups
+* [Obtainable Unobtainables](https://github.com/TheDeathlyCow/tdc-data/wiki/Obtainable-Unobtainables)
+
 ## Commands
 * [/freeze](https://github.com/TheDeathlyCow/tdc-data/wiki/Freeze-Command)
 
 # Extensions to Vanilla Features
 
 ## Commands
-* [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-Additions)
 * [/execute if](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-Additions)
+* [/scoreboard players operations](https://github.com/TheDeathlyCow/tdc-data/wiki/Scoreboard-Operation-Additions)
+* [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-Additions)
 
 ## Predicates
 * [light type](https://github.com/TheDeathlyCow/tdc-data/wiki/Light-Type-Predicate)
