@@ -10,7 +10,7 @@ scoreboard players operation <targets> <target objective> <operation> <sources> 
 
 Bitwise operators:
 
-* `**=` Exponent: Raises each `target`'s score to the power of `source`'s score, and stores the result in the `target`'s score.
+* `**=` Power/Exponent: Raises each `target`'s score to the power of `source`'s score, and stores the result in the `target`'s score.
 * `&=` AND: Calculates the bitwise 'AND' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `|=` OR: Calculates the bitwise 'OR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `^=` XOR: Calculates the bitwise 'XOR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
