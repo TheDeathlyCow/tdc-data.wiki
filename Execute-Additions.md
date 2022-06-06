@@ -1,5 +1,5 @@
 # Execute if item
-Adds a new condition to the `if` condition of the `execute command`. Allows the command to check if an item stored in block or entity is matches a given item predicate.
+Adds a new condition to the `if` parameter of `/execute`. Allows the command to check if an item stored in a block or entity matches a given item predicate.
 
 ## Syntax
 
@@ -11,11 +11,7 @@ For blocks:<br>
 
 ## Arguments
 
-`target`: Single entity. The target entity to test.
-<br><br>
-`pos`: Block position. The position of the block entity to test. 
-<br><br>
-`slot`: Item slot. The slot to check.
-<br><br>
-`item`: Item predicate. The item predicate to check against the item in the `slot`. May be given as a raw item or an item tag.
-<br><br>
+* `target`: Single entity. The target entity to test.
+* `pos`: Block position. The position of the block entity to test. 
+* `slot`: Item slot. The slot to check.
+* `item`: Item predicate. The item predicate to check against the item in the `slot`. May be given as a raw item or an item tag.
