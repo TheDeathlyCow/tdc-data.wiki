@@ -5,7 +5,49 @@ A quick visual reference to the structure of the command.
 
 ![](https://github.com/TheDeathlyCow/tdc-data/blob/master/docs/command_charts/freeze.png)
 
-# Syntax
+# Subcommands
 
-`freeze (set | add | remove | get) [<target>] (args...)`
+## Get
+
+Returns the number of freezing ticks of a single targeted entity.
+
+### Syntax
+
+Current and max:
+```freeze get [<target>] (current | max)```
+Progress:
+```freeze get [<target>] progress [<scale>]```
+
+### Arguments
+
+`current`: Returns the `target`'s current amount of freezing ticks
+<br><br>
+`max`: Returns the maximum number of freezing ticks that the `target` can have. In vanilla, this is always 140.
+<br><br>
+`progress`: Returns the percentage progress of frozen ticks this entity currently has, multiplied by `scale`.
+<br><br>
+`scale`: Float, default = 100.0. The amount to scale the result of `progress` by. 
+
+
+## Add, remove, set
+
+Each of these sub-commands are fairly similar, performing an operation on each of their target's freezing ticks. 
+
+### Syntax
+
+```freeze (add | remove | set) [<targets>] [<amount>] [<clamp: true>]```
+
+### Arguments
+
+`amount`: Integer >= 0. The amount of freezing ticks to add/remove/set on each target.
+<br><br>
+`clamp`: Boolean, default = true. If true, clamps the result of the operation between 0 and each target's maximum frozen ticks (typically 140). 
+<br><br>
+`add`: Adds `amount` of freezing ticks to each target's current freezing ticks. 
+<br><br>
+`remove `: Removes `amount` of freezing ticks from each target's current freezing ticks. 
+<br><br>
+`set`: Set the freezing ticks of each target to `amount`. 
+
+
 
