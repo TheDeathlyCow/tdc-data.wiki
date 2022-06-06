@@ -1,6 +1,6 @@
-# Bitwise Operators
+# Bitwise and Arithmetic Operators
 
-This mod adds the bitwise operators to the `scoreboard players operation` command. 
+This mod adds some handy bitwise and arithemtic operators to the `scoreboard players operation` command. 
 
 # Syntax
 
@@ -10,7 +10,8 @@ scoreboard players operation <targets> <target objective> <operation> <sources> 
 
 Bitwise operators:
 
-* `&=` AND: Calculates the bitwise 'AND' of each `target`'s score and `source`'s score, and stores the result in the `target`' score.
+* `**=` Exponent: Raises each `target`'s score to the power of `source`'s score, and stores the result in the `target`'s score.
+* `&=` AND: Calculates the bitwise 'AND' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `|=` OR: Calculates the bitwise 'OR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `^=` XOR: Calculates the bitwise 'XOR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `<<=` Signed left shift: Shifts each `target`'s score left by `source`'s score bits.
