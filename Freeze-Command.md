@@ -1,4 +1,4 @@
-The freeze command allows commands to get and modify the freezing ticks of entities (including players) without having to use `/data`. The command works similarly to `/scoreboard`.  
+The freeze command allows commands to get and modify the freezing ticks of entities (including players) without having to use `/data`. The command works similarly to `/scoreboard players`.  
 
 # Command structure 
 A quick visual guide to the structure of the command.
