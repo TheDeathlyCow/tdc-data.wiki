@@ -9,7 +9,7 @@ This client-side only item group adds a new group to the creative inventory that
 * Chain Command Block
 * Command Block Minecart
 * Structure Block
-* Structure Data Block
+* Structure Data Block^
 * Jigsaw
 * Structure Void
 * Knowledge Book
@@ -18,3 +18,5 @@ This client-side only item group adds a new group to the creative inventory that
 * Dragon Egg
 * Spawner
 * Light Block (levels 0-15)
+
+^ This block might appear as a duplicate of the structure block before it, but it is actually a different item stack.
