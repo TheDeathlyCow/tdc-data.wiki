@@ -22,7 +22,7 @@ Note that if a score is not tracked for the given objective, then the score will
 
 # NOT operation
 
-The NOT operation is handled as a separate subcommand of `/scoreboard players`.
+Because the NOT operation has only one operand, it is handled as a separate subcommand of `/scoreboard players`.
 
 # Syntax 
 
