@@ -29,7 +29,7 @@ freeze get <target> progress [<scale>]
 
 ### Output
 
-Returns the result of the get operation to the command output
+Returns the result of the get operation to the command output.
 
 ## Add, remove, set
 
@@ -53,6 +53,6 @@ freeze (add | remove | set) <targets> <amount> [<clamp: true>]
 
 ### Output
 
-Returns the sum of the freezing ticks of each target after execution
+Returns the sum of the freezing ticks of each target after execution to the command output.
 
 
