@@ -19,4 +19,4 @@ This client-side only item group adds a new group to the creative inventory that
 * Spawner
 * Light Block (levels 0-15)
 
-^ This block might look like a duplicate of the structure block before it, but it is actually a different item.
+^ This block might appear as a duplicate of the structure block before it, but it is actually a different item.
