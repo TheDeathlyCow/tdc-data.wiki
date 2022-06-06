@@ -14,7 +14,7 @@ Check that the current position has access to the sky:
     "condition": "minecraft:location_check",
     "predicate": {
         "light": {
-            "light": 14,
+            "light": 15,
             "tdcdata.type": {
                 "type": "sky",
                 "include_sky_darkness": false
