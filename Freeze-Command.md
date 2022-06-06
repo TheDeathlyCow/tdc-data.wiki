@@ -26,7 +26,7 @@ Progress:
 <br><br>
 `progress`: Returns the percentage progress of frozen ticks this entity currently has, multiplied by `scale`.
 <br><br>
-`scale`: Float, default = 100.0. The amount to scale the result of `progress` by. 
+`scale`: Float, default = 100.0. The amount to scale the result of `progress` by. Will not exceed 100%.
 
 
 ## Add, remove, set
