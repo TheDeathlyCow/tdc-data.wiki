@@ -1,0 +1,33 @@
+# Bitwise Operators
+
+This mod adds the bitwise operators to the `scoreboard players operation` command. 
+
+# Syntax
+
+```
+scoreboard players operation <targets> <target objective> <operation> <sources> <source objective>
+```
+
+Bitwise operators:
+
+* `&=` AND: Calculates the bitwise 'AND' of each `target`'s score and `source`'s score, and stores the result in the `target`' score.
+* `|=` OR: Calculates the bitwise 'OR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
+* `^=` XOR: Calculates the bitwise 'XOR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
+* `<<=` Signed left shift: Shifts each `target`'s score left by `source`'s score bits.
+* `>>=` Signed right shift: Shifts each `target`'s score right by `source`'s score bits.
+* `>>>=` Unsigned right shift: The same as `>>=`, except it does not shift the sign bit.
+
+Note that if a score is not tracked for the given objective, then the score will default to 0.
+
+# NOT operation
+
+The NOT operation is handled as a separate subcommand of `/scoreboard players`.
+
+# Syntax 
+
+```
+scoreboard players tdcdata.not <targets> <target objective>
+```
+
+Performs the unary bitwise complement on each `target`'s score for the `target objective`. 
+
