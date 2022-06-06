@@ -3,11 +3,15 @@ Adds a new condition to the `if` parameter of `/execute`. Allows the command to 
 
 ## Syntax
 
-For entities:<br>
-```execute if tdcdata.item entity <target> <slot> <item>```<br>
-<br>
-For blocks:<br>
-```execute if tdcdata.item block <pos> <slot> <item>```<br>
+For entities:
+```
+execute if tdcdata.item entity <target> <slot> <item>
+```
+
+For blocks:
+```
+execute if tdcdata.item block <pos> <slot> <item>
+```
 
 ## Arguments
 
