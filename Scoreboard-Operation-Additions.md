@@ -21,15 +21,30 @@ New operators:
 
 Note that if a score is not tracked for the given objective, then the score will default to 0.
 
-# NOT operation
+# Unary Math Operations
 
-Because the NOT operation has only one operand, it is handled as a separate subcommand of `/scoreboard players`.
+Because the many mathematical operations have only one operand, they are handled as a separate subcommand of `/scoreboard players` called `tdcdata.math`. The result of these operations always rounds down.
 
-# Syntax 
+## Syntax 
 
 ```
-scoreboard players tdcdata.not <targets> <target objective>
+scoreboard players tdcdata.math <operator> <targets> <target objective>
 ```
 
-Performs the unary bitwise complement on each `target`'s score for the `target objective`. 
+Possible Operators:
 
+* `~` Bitwise NOT: Performs the unary bitwise complement on each `target`'s score for the `target objective`. 
+* `!` Logical NOT: Takes the logical (boolean) inverse of each `target`'s score for the `target objective`. Zero values are treated as `false`, and non-zero values are treated as `true`.
+* `sqrt` Square Root: Computes the square root of each `target`'s score for the `target objective`. Rounds down.
+* `ln` Natural log: Computes the natural log (logarithm base `e`) of each `target`'s score for the `target objective`. Rounds down.
+* `log2` Log base 2: Computes the log base 2 of each `target`'s score for the `target objective`. Rounds down.
+* `log` Log base 10: Computes the log base 10 of each `target`'s score for the `target objective`. Rounds down.
+* `sin` Sine: Computes the sine of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `cos` Cosine: Computes the cosine of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `tan` Tangent: Computes the tangentof each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `asin` Arc-sine: Computes the arc-sine or inverse sine of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `acos` Arc-cosine: Computes the arc-cosine or inverse cosine of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `atan` Arc-tangent: Computes the arc-tangent or inverse tangent of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `sinh` Hyperbolic Sine: Computes the hyperbolic sine of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `cosh` Hyperbolic Cosine: Computes the hyperbolic cosine of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
+* `tanh` Hyperbolic Tangent: Computes the hyperbolic tangent of each `target`'s score for the `target objective`. Input is in degrees. Rounds down.
