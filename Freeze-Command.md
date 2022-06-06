@@ -19,16 +19,11 @@ Progress:<br>
 ```freeze get <target> progress [<scale>]```<br>
 
 ### Arguments
-`target`: Single entity. The target to get the freezing ticks of.
-<br><br>
-`current`: Returns the `target`'s current amount of freezing ticks. This is an optional argument, as this is the default behaviour of `get`. 
-<br><br>
-`max`: Returns the maximum number of freezing ticks that the `target` can have. In vanilla, this is always 140.
-<br><br>
-`progress`: Returns the percentage progress of frozen ticks this entity currently has, multiplied by `scale`.
-<br><br>
-`scale`: Float, default = 100.0. The amount to scale the result of `progress` by. Will not exceed 100%.
-
+* `target`: Single entity. The target to get the freezing ticks of.
+* `current`: Returns the `target`'s current amount of freezing ticks. This is an optional argument, as this is the default behaviour of `get`. 
+* `max`: Returns the maximum number of freezing ticks that the `target` can have. In vanilla, this is always 140.
+* `progress`: Returns the percentage progress of frozen ticks this entity currently has, multiplied by `scale`.
+* `scale`: Float, default = 100.0. The amount to scale the result of `progress` by. Will not exceed 100%.
 
 ## Add, remove, set
 
@@ -40,17 +35,12 @@ Each of these sub-commands are fairly similar, performing an operation on each o
 
 ### Arguments
 
-`targets`: Multiple entities. The targets to get the freezing ticks of.
-<br><br>
-`amount`: Integer >= 0. The amount of freezing ticks to add/remove/set on each target.
-<br><br>
-`clamp`: Boolean, default = true. If true, clamps the result of the operation between 0 and each target's maximum frozen ticks (typically 140). 
-<br><br>
-`add`: Adds `amount` of freezing ticks to each target's current freezing ticks. 
-<br><br>
-`remove`: Removes `amount` of freezing ticks from each target's current freezing ticks. 
-<br><br>
-`set`: Set the freezing ticks of each target to `amount`. 
+* `targets`: Multiple entities. The targets to get the freezing ticks of.
+* `amount`: Integer >= 0. The amount of freezing ticks to add/remove/set on each target.
+* `clamp`: Boolean, default = true. If true, clamps the result of the operation between 0 and each target's maximum frozen ticks (typically 140). 
+* `add`: Adds `amount` of freezing ticks to each target's current freezing ticks. 
+* `remove`: Removes `amount` of freezing ticks from each target's current freezing ticks. 
+* `set`: Set the freezing ticks of each target to `amount`. 
 
 
 
