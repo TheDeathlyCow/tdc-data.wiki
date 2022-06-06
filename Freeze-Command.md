@@ -13,10 +13,14 @@ Returns the number of freezing ticks of a single targeted entity.
 
 ### Syntax
 
-Current and max:<br>
-```freeze get <target> [(current | max)]```<br>
-Progress:<br>
-```freeze get <target> progress [<scale>]```<br>
+Current and max
+```
+freeze get <target> [(current | max)]
+```
+Progress:
+```
+freeze get <target> progress [<scale>]
+```
 
 ### Arguments
 * `target`: Single entity. The target to get the freezing ticks of.
@@ -31,7 +35,9 @@ Each of these sub-commands are fairly similar, performing an operation on each o
 
 ### Syntax
 
-```freeze (add | remove | set) <targets> <amount> [<clamp: true>]```
+```
+freeze (add | remove | set) <targets> <amount> [<clamp: true>]
+```
 
 ### Arguments
 
