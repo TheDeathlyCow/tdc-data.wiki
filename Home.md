@@ -13,4 +13,7 @@ The namespace / modid of this mod is `tdc-data`.
 
 ## Commands
 * [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-Additions)
-* [/execute if](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-if-Additions)
+* [/execute if](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-Additions)
+
+## Predicates
+* [light type](https://github.com/TheDeathlyCow/tdc-data/wiki/Light-Type-Predicate)
