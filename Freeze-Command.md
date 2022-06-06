@@ -20,7 +20,7 @@ Progress:
 
 ### Arguments
 
-`current`: Returns the `target`'s current amount of freezing ticks
+`current`: Returns the `target`'s current amount of freezing ticks. This is an optional argument, as this is the default behaviour of `get`. 
 <br><br>
 `max`: Returns the maximum number of freezing ticks that the `target` can have. In vanilla, this is always 140.
 <br><br>
