@@ -19,7 +19,8 @@ Progress:<br>
 ```freeze get [<target>] progress [<scale>]```<br>
 
 ### Arguments
-
+`target`: Single entity. The target to get the freezing ticks of.
+<br><br>
 `current`: Returns the `target`'s current amount of freezing ticks. This is an optional argument, as this is the default behaviour of `get`. 
 <br><br>
 `max`: Returns the maximum number of freezing ticks that the `target` can have. In vanilla, this is always 140.
@@ -39,6 +40,8 @@ Each of these sub-commands are fairly similar, performing an operation on each o
 
 ### Arguments
 
+`targets`: Multiple entities. The targets to get the freezing ticks of.
+<br><br>
 `amount`: Integer >= 0. The amount of freezing ticks to add/remove/set on each target.
 <br><br>
 `clamp`: Boolean, default = true. If true, clamps the result of the operation between 0 and each target's maximum frozen ticks (typically 140). 
