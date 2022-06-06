@@ -48,7 +48,7 @@ Each of these sub-commands are fairly similar, performing an operation on each o
 <br><br>
 `add`: Adds `amount` of freezing ticks to each target's current freezing ticks. 
 <br><br>
-`remove `: Removes `amount` of freezing ticks from each target's current freezing ticks. 
+`remove`: Removes `amount` of freezing ticks from each target's current freezing ticks. 
 <br><br>
 `set`: Set the freezing ticks of each target to `amount`. 
 
