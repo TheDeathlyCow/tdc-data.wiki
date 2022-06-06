@@ -17,5 +17,5 @@ For blocks:<br>
 <br><br>
 `slot`: Item slot. The slot to check.
 <br><br>
-`item`: Item predicate. The item predicate to check against the item in the `slot`. 
+`item`: Item predicate. The item predicate to check against the item in the `slot`. May be given as a raw item or an item tag.
 <br><br>
