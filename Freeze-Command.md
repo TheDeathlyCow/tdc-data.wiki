@@ -13,10 +13,10 @@ Returns the number of freezing ticks of a single targeted entity.
 
 ### Syntax
 
-Current and max:
-```freeze get [<target>] (current | max)```
-Progress:
-```freeze get [<target>] progress [<scale>]```
+Current and max:<br>
+```freeze get [<target>] (current | max)```<br>
+Progress:<br>
+```freeze get [<target>] progress [<scale>]```<br>
 
 ### Arguments
 
