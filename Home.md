@@ -12,5 +12,5 @@ The namespace / modid of this mod is `tdc-data`.
 # Extensions to Vanilla Features
 
 ## Commands
-* [/team modify]()
-* [/execute if]()
+* [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-additions)
+* [/execute if](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-if-Additions)
