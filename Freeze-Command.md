@@ -9,8 +9,6 @@ A quick visual guide to the structure of the command.
 
 ## Get
 
-Returns the number of freezing ticks of a single targeted entity.
-
 ### Syntax
 
 Current and max
@@ -28,6 +26,10 @@ freeze get <target> progress [<scale>]
 * `max`: Returns the maximum number of freezing ticks that the `target` can have. In vanilla, this is always 140.
 * `progress`: Returns the percentage progress of frozen ticks this entity currently has, multiplied by `scale`.
 * `scale`: Float, default = 100.0. The amount to scale the result of `progress` by. Will not exceed 100%.
+
+### Output
+
+Returns the result of the get operation to the command output
 
 ## Add, remove, set
 
@@ -48,5 +50,9 @@ freeze (add | remove | set) <targets> <amount> [<clamp: true>]
 * `remove`: Removes `amount` of freezing ticks from each target's current freezing ticks. 
 * `set`: Set the freezing ticks of each target to `amount`. 
 
+
+### Output
+
+Returns the sum of the freezing ticks of each target after execution
 
 
