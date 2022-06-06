@@ -7,10 +7,10 @@ The namespace / modid of this mod is `tdc-data`.
 # New Things
 
 ## Commands
-* /freeze
+* [/freeze](https://github.com/TheDeathlyCow/tdc-data/wiki/Freeze-Command)
 
 # Extensions to Vanilla Features
 
 ## Commands
-* /team modify
-* /execute if
+* [/team modify]()
+* [/execute if]()
