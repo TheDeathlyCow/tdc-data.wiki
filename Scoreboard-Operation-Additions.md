@@ -28,7 +28,7 @@ Because the many mathematical operations have only one operand, they are handled
 ## Syntax 
 
 ```
-scoreboard players tdcdata.math <operator> <targets> <target objective>
+scoreboard players tdcdata.function <operator> <targets> <target objective>
 ```
 
 Possible Operators:
