@@ -24,7 +24,7 @@ Note that if a score is not tracked for the given objective, then the score will
 
 # Unary Math Operations
 
-Because the many mathematical operations have only one operand, they are handled as a separate subcommand of `/scoreboard players` called `tdcdata.function`. The result of these operations is always floored (i.e., rounded down).
+Because the many mathematical operations have only one operand, they are handled as a separate subcommand of `/scoreboard players` called `tdcdata.function`. In cases where the output of a function is a float, the result will always floored (i.e., rounded down).
 
 ## Syntax 
 
