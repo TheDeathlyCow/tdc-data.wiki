@@ -41,3 +41,26 @@ Possible Operators:
 * `log2` Log base 2: Computes the log base 2 of each `target`'s score for the `target objective`. Rounds down.
 * `log` Log base 10: Computes the log base 10 of each `target`'s score for the `target objective`. Rounds down.
 * `rand` Random: For each `target` score, generates a random number and stores it into that score.
+
+# Random
+
+A new sub command of `/scoreboard players` that allows you to create random numbers with bounds more easily.
+
+## Syntax
+
+```
+scoreboard players tdcdata.random [<bound>]
+```
+
+## Arguments
+
+* `bound`: Integer > 0. The maximum upper bound of the random number (exclusive). By default, there is no bound. 
+
+## Usage
+
+This command is best used with `execute store result`, as the command does not modify and scores or data storage, instead it returns the random number as the result for the command. 
+
+Example usage:
+```
+execute store result score Steve ExampleObjective run scoreboard players tdcdata.random 100
+```
