@@ -2,7 +2,7 @@
 Welcome to the Datapack Utilities wiki! This wiki contains documentation for the various things added by this mod,
 such as commands, predicates, and more!
 
-The namespace / modid of this mod is `tdc-data`. 
+The namespace / modid of this mod is `tdcdata`. 
 
 # New Things
 
