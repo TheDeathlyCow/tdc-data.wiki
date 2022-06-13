@@ -16,7 +16,7 @@ The namespace / modid of this mod is `tdc-data`.
 
 ## Commands
 * [/execute if](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-Additions)
-* [/scoreboard players operations](https://github.com/TheDeathlyCow/tdc-data/wiki/Scoreboard-Operation-Additions)
+* [/scoreboard players](https://github.com/TheDeathlyCow/tdc-data/wiki/Scoreboard-Operation-Additions)
 * [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-Additions)
 
 ## Predicates
