@@ -37,7 +37,7 @@ Possible Operators:
 * `~` Bitwise NOT: Performs the unary bitwise complement on each `target`'s score for the `target objective`. 
 * `!` Logical NOT: Takes the logical (boolean) inverse of each `target`'s score for the `target objective`. Zero values are treated as `false`, and non-zero values are treated as `true`.
 * `abs` Absolute value: Computes the absolute value of `target`'s score for the `target objective`.
-* `sqrt` Square Root: Computes the square root of each `target`'s score for the `target objective`. Rounds down.
+* `sqrt` Square Root: Computes the square root of each `target`'s score for the `target objective`. Rounds down. Negative values are set to 0.
 * `ln` Natural log: Computes the natural log (logarithm base *e*) of each `target`'s score for the `target objective`. Rounds down.
 * `log2` Log base 2: Computes the log base 2 of each `target`'s score for the `target objective`. Rounds down.
 * `log` Log base 10: Computes the log base 10 of each `target`'s score for the `target objective`. Rounds down.
