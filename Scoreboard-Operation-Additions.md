@@ -54,7 +54,7 @@ scoreboard players tdcdata.random [<bound>]
 
 ## Arguments
 
-* `bound`: Integer > 0. The maximum upper bound of the random number (exclusive). By default, there is no bound. 
+* `bound`: Integer > 0. The maximum upper bound of the random number (exclusive). Must be positive. By default, there is no bound. 
 
 ## Usage
 
