@@ -9,9 +9,9 @@ execture store (result | success) tdcdata.attribute <target> <attribute> base <s
 
 ## Arguments
 
-* `target`: Single entity, the target with an attribute to store the result/success in
-* `attribute`: Attribute, the namespaced ID of the attribute of `target` to store the result/success in
-* `scale`: Float, the scale by which to multiply the result/success before storing it in the `target`'s `attribute`. 
+* `target`: Single entity. The target with an attribute to store the result/success in
+* `attribute`: Attribute. The namespaced ID of the attribute of `target` to store the result/success in
+* `scale`: Float. The scale by which to multiply the result/success before storing it in the `target`'s `attribute`. 
 
 # Execute if item
 Adds a new condition to the `if` parameter of `/execute`. Allows the command to check if an item stored in a block or entity matches a given item predicate.
