@@ -5,12 +5,12 @@ Adds a new condition to the `if` parameter of `/execute`. Allows the command to 
 
 For entities:
 ```
-execute if tdcdata.item entity <target> <slot> <item>
+execute (if | unless) tdcdata.item entity <target> <slot> <item>
 ```
 
 For blocks:
 ```
-execute if tdcdata.item block <pos> <slot> <item>
+execute (if | unless) tdcdata.item block <pos> <slot> <item>
 ```
 
 ## Arguments
