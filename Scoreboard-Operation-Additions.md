@@ -17,7 +17,7 @@ New operators:
 * `^=` XOR: Calculates the bitwise 'XOR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `<<=` Signed left shift: Shifts each `target`'s score left by `source`'s score bits.
 * `>>=` Signed right shift: Shifts each `target`'s score right by `source`'s score bits.
-* `>>>=` Unsigned right shift: The same as `>>=`, except it does not shift the sign bit.
+* `>>>=` Unsigned right shift: The same as `>>=`, except it treats the input as an unsigned integer. 
 
 Note that if a score is not tracked for the given objective, then the score will default to 0.
 
