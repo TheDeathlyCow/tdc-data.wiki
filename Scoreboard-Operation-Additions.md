@@ -11,7 +11,7 @@ scoreboard players operation <targets> <target objective> <operator> <sources> <
 New operators:
 
 * `**=` Power/Exponent: Raises each `target`'s score to the power of `source`'s score, and stores the result in the `target`'s score.
-* `log_b` Logarithm with arbitary base: Calculates the logarithm of each `target`'s score with base `source`. Rounds down. For example, the expression _**x = log<sub>y</sub>(x)**_ in a scoreboard would be `scoreboard players operation x objectiveX log_b y objectiveY`.
+* `log_b` Logarithm with arbitary base: Calculates the logarithm of each `target`'s score with base `source`. Rounds towards zero. For example, the expression _**x = log<sub>y</sub>(x)**_ in a scoreboard would be `scoreboard players operation x objectiveX log_b y objectiveY`.
 * `&=` AND: Calculates the bitwise 'AND' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `|=` OR: Calculates the bitwise 'OR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
 * `^=` XOR: Calculates the bitwise 'XOR' of each `target`'s score and `source`'s score, and stores the result in the `target`'s score.
@@ -24,7 +24,7 @@ Note that if a score is not tracked for the given objective, then the score will
 
 # Unary Math Operations
 
-Because the many mathematical operations have only one operand, they are handled as a separate subcommand of `/scoreboard players` called `tdcdata.function`. In cases where the output of a function is a float, the result will always floored (i.e., rounded down).
+Because the many mathematical operations have only one operand, they are handled as a separate subcommand of `/scoreboard players` called `tdcdata.function`. In cases where the output of a function is a float, the result will always be rounded towards zero. For example, `3.14` will become `3` and `-3.14` will become `-3`.
 
 ## Syntax 
 
@@ -37,10 +37,10 @@ Possible Operators:
 * `~` Bitwise NOT: Performs the unary bitwise complement on each `target`'s score for the `target objective`. 
 * `!` Logical NOT: Takes the logical (boolean) inverse of each `target`'s score for the `target objective`. Zero values are treated as `false`, and non-zero values are treated as `true`.
 * `abs` Absolute value: Computes the absolute value of `target`'s score for the `target objective`.
-* `sqrt` Square Root: Computes the square root of each `target`'s score for the `target objective`. Rounds down. Negative inputs generate an error.
-* `ln` Natural log: Computes the natural log (logarithm base *e*) of each `target`'s score for the `target objective`. Rounds down. Negative inputs generate an error.
-* `log2` Log base 2: Computes the log base 2 of each `target`'s score for the `target objective`. Rounds down. Negative inputs generate an error.
-* `log` Log base 10: Computes the log base 10 of each `target`'s score for the `target objective`. Rounds down. Negative inputs generate an error.
+* `sqrt` Square Root: Computes the square root of each `target`'s score for the `target objective`. Rounds towards zero. Negative inputs generate an error.
+* `ln` Natural log: Computes the natural log (logarithm base *e*) of each `target`'s score for the `target objective`. Rounds towards zero. Negative inputs generate an error.
+* `log2` Log base 2: Computes the log base 2 of each `target`'s score for the `target objective`. Rounds towards zero. Negative inputs generate an error.
+* `log` Log base 10: Computes the log base 10 of each `target`'s score for the `target objective`. Rounds towards zero. Negative inputs generate an error.
 * `rand` Random: For each `target` score, generates a random number and stores it into that score.
 
 # Random
