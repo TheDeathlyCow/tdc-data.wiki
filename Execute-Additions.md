@@ -1,4 +1,4 @@
-# Execute Store Attribute<sup>[Upcoming]</sup>
+# Execute Store Attribute
 
 Stores the result or success of a command into an entity attribute 
 
