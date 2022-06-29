@@ -15,9 +15,10 @@ The namespace / modid of this mod is `tdcdata`.
 # Extensions to Vanilla Features
 
 ## Commands
-* [/execute if](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-Additions)
+* [/execute](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-Additions)
 * [/scoreboard players](https://github.com/TheDeathlyCow/tdc-data/wiki/Scoreboard-Operation-Additions)
 * [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-Additions)
+* [/time](https://github.com/TheDeathlyCow/tdc-data/wiki/Time-Additions)
 
 ## Predicates
 * [light type](https://github.com/TheDeathlyCow/tdc-data/wiki/Light-Type-Predicate)
