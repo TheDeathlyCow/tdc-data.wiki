@@ -11,7 +11,7 @@ The namespace / modid of this mod is `tdcdata`.
 
 ## Commands
 * [/freeze](https://github.com/TheDeathlyCow/tdc-data/wiki/Freeze-Command)
-* [/health](https://github.com/TheDeathlyCow/tdc-data/wiki/Health-Command)
+* [/health](https://github.com/TheDeathlyCow/tdc-data/wiki/Health-Command)<sup>[Upcoming]</sup>
 
 # Extensions to Vanilla Features
 
