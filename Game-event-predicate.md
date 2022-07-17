@@ -3,8 +3,8 @@ A game event predicate is a new type of predicate used by advancement criteria (
 # JSON Structure
 
 * `events`: A list of game event resource locations. Example: `minecraft:step`. 
-* `tag`: A string [game event tag](https://minecraft.fandom.com/wiki/Tag#Game_events) resource locations. Example: `minecraft:vibrations`. 
-* `frequency`: An integer from 0 to 15 representing the frequency of the event, if the event is listened to by sculk sensors. 
+* `tag`: A [game event tag](https://minecraft.fandom.com/wiki/Tag#Game_events) resource location. Example: `minecraft:vibrations`. 
+* `frequency`: An integer from 0 to 15 representing the frequency of an event in a sculk sensor. Only applies if the event is listened to by sculk sensors. 
 
 Example predicate:
 ```json
