@@ -12,7 +12,7 @@ Example predicate:
     "events": [
         "minecraft:step"
     ],
-    "tag": "minecraft:vibration",
+    "tag": "minecraft:vibrations",
     "frequency": 1
 }
 ```
