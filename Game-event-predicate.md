@@ -19,7 +19,7 @@ Example predicates:
 
 ```json
 {
-    "tag": "minecraft:vibrations",
+    "tag": "minecraft:warden_can_listen",
     "frequency": {
         "min": 1,
         "max": 3
