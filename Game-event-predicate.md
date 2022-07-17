@@ -1,4 +1,4 @@
-A game event predicate is a new type of predicate used by advancement criteria (aka triggers). Game events are the events are mostly used to trigger things like sculk sensors, but they are also used in a couple of other places. Therefore, not all game events are necessarily sculk events. However, in vanilla most, if not all, game events that players can trigger are also sculk sensor events. 
+A game event predicate is a new type of predicate used by advancement criteria (aka triggers). Game events are the events are mostly used to trigger things like sculk sensors, but they are also used in a couple of other places. Therefore, not all game events are necessarily sculk events. However, in vanilla most, if not all, game events that players can trigger in vanilla are also sculk sensor events. Mods may add events that can be triggered by players but are not listened to by sculk sensors, however, and those can also be used here. 
 
 # JSON Structure
 
