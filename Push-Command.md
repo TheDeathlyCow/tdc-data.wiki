@@ -2,8 +2,8 @@ The push command can be used to push entities in a given direction.
 
 # Syntax
 
-```
-tdcdata push <target: Entity> <velocity: Position>
+```mcfunction
+tdcdata push <target:> <velocity>
 ```
 
 ## Arguments
@@ -20,13 +20,13 @@ Note that using any absolute coordinates (i.e., coordinates that don't start wit
 ## Examples
 
 Push self up
-```
+```mcfunction
 tdcdata push @s ~ ~0.1 ~
 ```
 
 Push self up and forward
 
-```
+```mcfunction
 tdcdata push @s ^ ^0.1 ^0.1
 ```
 
