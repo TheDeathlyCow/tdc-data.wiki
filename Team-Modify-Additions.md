@@ -2,7 +2,7 @@
 
 ## Syntax
 
-```
+```mcfunction
 team modify <team> tdcdata.keepInventory <value>
 ```
 
