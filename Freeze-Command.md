@@ -12,11 +12,11 @@ A quick visual guide to the structure of the command.
 ### Syntax
 
 Current and max
-```
-tdcdata freeze get <target> [(current | max)]
+```mcfunction
+tdcdata freeze get <target> [(current|max)]
 ```
 Progress:
-```
+```mcfunction
 tdcdata freeze get <target> progress [<scale>]
 ```
 
@@ -37,8 +37,8 @@ Each of these sub-commands are fairly similar, performing an operation on each o
 
 ### Syntax
 
-```
-tdcdata freeze (add | remove | set) <targets> <amount> [<clamp: true>]
+```mcfunction
+tdcdata freeze (add|remove|set) <targets> <amount> [<clamp>]
 ```
 
 ### Arguments
