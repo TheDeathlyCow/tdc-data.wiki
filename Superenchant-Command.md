@@ -3,5 +3,5 @@ The super enchant command is like the Vanilla /enchant command, except it bypass
 # Syntax
 
 ```
-tdcdata superenchant <target: Entity> <enchantment: Enchantment ID> [<level: Integer=1>]
+tdcdata superenchant <targets: Entities> <enchantment: Enchantment ID> [<level: Integer=1>]
 ```
