@@ -14,6 +14,10 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 
 * [/tdcdata freeze](https://github.com/TheDeathlyCow/tdc-data/wiki/Freeze-Command)
 * [/tdcdata health](https://github.com/TheDeathlyCow/tdc-data/wiki/Health-Command)
+* [/tdcdata motion]()
+* [/tdcdata ride]()
+* [/tdcdata playanimation]()
+* [/tdcdata superenchant]()
 
 # Extensions to Vanilla Features
 
