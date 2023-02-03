@@ -16,8 +16,8 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 * [/tdcdata health](https://github.com/TheDeathlyCow/tdc-data/wiki/Health-Command)
 * [/tdcdata push](https://github.com/TheDeathlyCow/tdc-data/wiki/Push-Command)
 * [/tdcdata ride](https://github.com/TheDeathlyCow/tdc-data/wiki/Ride-Command)
-* [/tdcdata playanimation]()
-* [/tdcdata superenchant]()
+* [/tdcdata playanimation](https://github.com/TheDeathlyCow/tdc-data/wiki/Play-Animation-Command)
+* [/tdcdata superenchant](https://github.com/TheDeathlyCow/tdc-data/wiki/Superenchant-Command)
 
 ## Advancement Triggers
 
