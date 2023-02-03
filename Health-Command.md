@@ -2,10 +2,6 @@
 
 The health command allows commands to get and modify the health of a living entity (including players) without having to use `/data`. The command works similarly to `/scoreboard players`.  
 
-# Command structure 
-A quick visual guide to the structure of the command.
-
-![](https://github.com/TheDeathlyCow/tdc-data/blob/master/docs/command_charts/health.png)
 
 # Subcommands
 
@@ -15,7 +11,7 @@ A quick visual guide to the structure of the command.
 
 Current and max
 ```
-health get <target> [(current | max)]
+tdcdata health get <target> [(current | max)]
 ```
 ### Arguments
 * `target`: Single entity. The target to get the health of.
@@ -33,7 +29,7 @@ Each of these sub-commands are fairly similar, performing an operation on their 
 ### Syntax
 
 ```
-health (add | remove | set) <target> <amount> [<clamp: true>]
+tdcdata health (add | remove | set) <target> <amount> [<clamp: true>]
 ```
 
 ### Arguments
