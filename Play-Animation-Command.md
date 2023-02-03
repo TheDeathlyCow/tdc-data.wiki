@@ -2,8 +2,8 @@ The playanimation command can be used to force some entities to perform certain 
 
 # Syntax
 
-```
-tdcdata playanimation <target: Entity> <animation> <args...>
+```mcfunction
+tdcdata playanimation <target> <animation> <args...>
 ```
 
 ## Arguments
@@ -16,35 +16,35 @@ tdcdata playanimation <target: Entity> <animation> <args...>
 
 Causes the target to jump
 
-```
-tdcdata playanimation <target: Entity> jump
+```mcfunction
+tdcdata playanimation <target> jump
 ```
 
 ### Hurt
 
 Causes the target to play their hurt animation
 
-```
-tdcdata playanimation <target: Entity> hurt
+```mcfunction
+tdcdata playanimation <target> hurt
 ```
 
 ### Jump
 
 Causes the target to jump
 
-```
-tdcdata playanimation <target: Entity> jump
+```mcfunction
+tdcdata playanimation <target> jump
 ```
 
 ### Warn
 
 Causes the target to warn. Note that this will only work if the target is a Polar Bear. Otherwise, it will generate an error.
 
-```
-tdcdata playanimation <target: Entity> warn <[state: Boolean=true]>
+```mcfunction
+tdcdata playanimation <target> warn <[state]>
 ```
 
-* `warn`: Boolean. Whether to start or stop warning.
+* `state`: Boolean. Whether to start or stop warning.
 
 # Output
 
