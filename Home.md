@@ -19,13 +19,21 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 * [/tdcdata playanimation]()
 * [/tdcdata superenchant]()
 
-# Advancement Triggers
+## Advancement Triggers
 
 * [Use item]()
 * [Trigger Vibration]()
 * [Player Trigger Sculk Sensor]()
 * [Player Trigger Sculk Shrieker]()
 * [Player Alerts Warden]()
+
+## Statistics
+
+* [Use Item]()
+* [Use Block()
+* [Use Entity]()
+* [Attack Block()
+* [Attack Entity]()
 
 # Extensions to Vanilla Features
 
