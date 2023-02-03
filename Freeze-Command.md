@@ -13,11 +13,11 @@ A quick visual guide to the structure of the command.
 
 Current and max
 ```
-freeze get <target> [(current | max)]
+tdcdata freeze get <target> [(current | max)]
 ```
 Progress:
 ```
-freeze get <target> progress [<scale>]
+tdcdata freeze get <target> progress [<scale>]
 ```
 
 ### Arguments
@@ -38,7 +38,7 @@ Each of these sub-commands are fairly similar, performing an operation on each o
 ### Syntax
 
 ```
-freeze (add | remove | set) <targets> <amount> [<clamp: true>]
+tdcdata freeze (add | remove | set) <targets> <amount> [<clamp: true>]
 ```
 
 ### Arguments
