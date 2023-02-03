@@ -3,12 +3,12 @@
 Stores the result or success of a command into an entity attribute 
 
 ## Syntax
-```
-execture store (result | success) tdcdata.attribute <target: Entity> <attribute> base <scale: Float>
+```mcfunction
+execture store (result|success) tdcdata.attribute <target> <attribute> base <scale>
 ```
 
-```
-execture store (result | success) tdcdata.attribute <target: Entity> <attribute> multiplier <uuid: UUID> <name: String> <scale: Float> (add | multiply | multiply_base)
+```mcfunction
+execture store (result|success) tdcdata.attribute <target> <attribute> multiplier <uuid> <name> <scale> (add|multiply|multiply_base)
 ```
 
 ## Arguments
@@ -25,13 +25,13 @@ Adds a new condition to the `if` parameter of `/execute`. Allows the command to 
 ## Syntax
 
 For entities:
-```
-execute (if | unless) tdcdata.item entity <target> <slot> <item>
+```mcfunction
+execute (if|unless) tdcdata.item entity <target> <slot> <item>
 ```
 
 For blocks:
-```
-execute (if | unless) tdcdata.item block <pos> <slot> <item>
+```mcfunction
+execute (if|unless) tdcdata.item block <pos> <slot> <item>
 ```
 
 ## Arguments
