@@ -4,7 +4,7 @@ This mod adds some handy bitwise and arithemtic operators to the `scoreboard pla
 
 # Syntax
 
-```
+```mcfunction
 scoreboard players operation <targets> <target objective> <operator> <sources> <source objective>
 ```
 
@@ -28,7 +28,7 @@ Because the many mathematical operations have only one operand, they are handled
 
 ## Syntax 
 
-```
+```mcfunction
 scoreboard players tdcdata.function <operator> <targets> <target objective>
 ```
 
@@ -49,7 +49,7 @@ A new sub command of `/scoreboard players` that allows you to create random numb
 
 ## Syntax
 
-```
+```mcfunction
 scoreboard players tdcdata.random [<bound>]
 ```
 
