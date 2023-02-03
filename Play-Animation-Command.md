@@ -41,7 +41,7 @@ tdcdata playanimation <target> jump
 Causes the target to warn. Note that this will only work if the target is a Polar Bear. Otherwise, it will generate an error.
 
 ```mcfunction
-tdcdata playanimation <target> warn <[state]>
+tdcdata playanimation <target> warn [<state>]
 ```
 
 * `state`: Boolean. Whether to start or stop warning.
