@@ -3,11 +3,9 @@
 The health command allows commands to get and modify the health of a living entity (including players) without having to use `/data`. The command works similarly to `/scoreboard players`.  
 
 
-# Subcommands
+# Syntax
 
 ## Get
-
-### Syntax
 
 Current and max
 ```
