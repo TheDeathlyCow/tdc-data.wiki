@@ -8,7 +8,7 @@ execture store (result|success) tdcdata.attribute <target> <attribute> base <sca
 ```
 
 ```mcfunction
-execture store (result|success) tdcdata.attribute <target> <attribute> multiplier <uuid> <name> <scale> (add|multiply|multiply_base)
+execture store (result|success) tdcdata.attribute <target> <attribute> modifier <uuid> <name> <scale> (add|multiply|multiply_base)
 ```
 
 ## Arguments
