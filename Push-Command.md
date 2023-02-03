@@ -3,13 +3,13 @@ The push command can be used to push entities in a given direction.
 # Syntax
 
 ```mcfunction
-tdcdata push <target> <velocity>
+tdcdata push <target> <force>
 ```
 
 ## Arguments
 
-* `target`: Entity. The target to apply the motion to.
-* `velocity`: Position. The velocity to apply to the entity. Note that only relative coordinate syntax is allowed here, using absolute numbers will result in an error.
+* `target`: Entity. The target to apply the force to.
+* `force`: Position. The force to apply to the entity. Note that only relative coordinate syntax is allowed here, using absolute numbers will result in an error.
 
 ## Output
 
