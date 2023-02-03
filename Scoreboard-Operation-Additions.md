@@ -62,6 +62,6 @@ scoreboard players tdcdata.random [<bound>]
 This command is best used with `execute store result`, as the command does not modify and scores or data storage, instead it returns the random number as the result for the command. 
 
 Example usage:
-```
+```mcfunction
 execute store result score Steve ExampleObjective run scoreboard players tdcdata.random 100
 ```
