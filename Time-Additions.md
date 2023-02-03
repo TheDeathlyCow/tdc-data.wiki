@@ -4,6 +4,6 @@ Queries the current UNIX time epoch in seconds. Returned as a signed 32-bit inte
 
 ## Syntax
 
-```
+```mcfunction
 time query tdcdata.epoch
 ```
