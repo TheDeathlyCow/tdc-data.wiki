@@ -2,10 +2,10 @@ The Ride command in Datapack Extensions is essentially a port of the upcoming 1.
 
 # Syntax
 
-```
-tdcdata ride <target: Entity> mount <vehicle: Entity> [<force: Boolean=true>]
+```mcfunction
+tdcdata ride <target> mount <vehicle> [<force>]
 ```
 
-```
-tdcdata ride <target: Entity> dismount
+```mcfunction
+tdcdata ride <target> dismount
 ```
