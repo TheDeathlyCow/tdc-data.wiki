@@ -30,9 +30,9 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 ## Statistics
 
 * [Use Item]()
-* [Use Block()
+* [Use Block]()
 * [Use Entity]()
-* [Attack Block()
+* [Attack Block]()
 * [Attack Entity]()
 
 # Extensions to Vanilla Features
