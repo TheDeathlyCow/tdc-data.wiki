@@ -13,7 +13,6 @@ This client-side only item group adds a new group to the creative inventory that
 * Jigsaw
 * Structure Void
 * Knowledge Book
-* Sculk Sensor <sup>[Until 1.19]</sup>
 * Bundle
 * Dragon Egg
 * Spawner
