@@ -35,6 +35,11 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 * [Attack Block]()
 * [Attack Entity]()
 
+## Data-Types
+
+* [Item Base Attribute Modifiers]()
+* [Item Predicates]()
+
 # Extensions to Vanilla Features
 
 ## Commands
