@@ -10,8 +10,8 @@ The namespace / modid of this mod is `tdcdata`.
 * [Obtainable Unobtainables](https://github.com/TheDeathlyCow/tdc-data/wiki/Obtainable-Unobtainables)
 
 ## Commands
-* [/freeze](https://github.com/TheDeathlyCow/tdc-data/wiki/Freeze-Command)
-* [/health](https://github.com/TheDeathlyCow/tdc-data/wiki/Health-Command)<sup>[Upcoming]</sup>
+* [/tdcdata freeze](https://github.com/TheDeathlyCow/tdc-data/wiki/Freeze-Command)
+* [/tdcdata health](https://github.com/TheDeathlyCow/tdc-data/wiki/Health-Command)
 
 # Extensions to Vanilla Features
 
@@ -19,7 +19,7 @@ The namespace / modid of this mod is `tdcdata`.
 * [/execute](https://github.com/TheDeathlyCow/tdc-data/wiki/Execute-Additions)
 * [/scoreboard players](https://github.com/TheDeathlyCow/tdc-data/wiki/Scoreboard-Operation-Additions)
 * [/team modify](https://github.com/TheDeathlyCow/tdc-data/wiki/Team-Modify-Additions)
-* [/time<sup>[Upcoming]</sup>](https://github.com/TheDeathlyCow/tdc-data/wiki/Time-Additions)
+* [/time](https://github.com/TheDeathlyCow/tdc-data/wiki/Time-Additions)
 
 ## Predicates
 * [light type](https://github.com/TheDeathlyCow/tdc-data/wiki/Light-Type-Predicate)
