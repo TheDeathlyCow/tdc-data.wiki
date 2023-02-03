@@ -3,7 +3,7 @@ The push command can be used to push entities in a given direction.
 # Syntax
 
 ```mcfunction
-tdcdata push <target:> <velocity>
+tdcdata push <target> <velocity>
 ```
 
 ## Arguments
