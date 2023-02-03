@@ -3,5 +3,5 @@ The super enchant command is like the Vanilla /enchant command, except it bypass
 # Syntax
 
 ```mcfunction
-tdcdata superenchant <targets: Entities> <enchantment: Enchantment ID> [<level:Integer=1>]
+tdcdata superenchant <targets> <enchantment> [<level>]
 ```
