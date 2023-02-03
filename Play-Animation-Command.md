@@ -3,7 +3,7 @@ The playanimation command can be used to force some entities to perform certain 
 # Syntax
 
 ```mcfunction
-tdcdata playanimation <target> <animation> <args...>
+tdcdata playanimation <target> <animation> <args>
 ```
 
 ## Arguments
