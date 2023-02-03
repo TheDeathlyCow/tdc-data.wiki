@@ -1,9 +1,9 @@
-The motion command can be used to apply motion to entities. Motion can be used to push entities in certain directions.
+The push command can be used to push entities in a given direction.
 
 # Syntax
 
 ```
-tdcdata motion <target: Entity> <velocity: Position>
+tdcdata push <target: Entity> <velocity: Position>
 ```
 
 ## Arguments
@@ -21,12 +21,12 @@ Note that using any absolute coordinates (i.e., coordinates that don't start wit
 
 Push self up
 ```
-tdcdata motion @s ~ ~0.1 ~
+tdcdata push @s ~ ~0.1 ~
 ```
 
 Push self up and forward
 
 ```
-tdcdata motion @s ^ ^0.1 ^0.1
+tdcdata push @s ^ ^0.1 ^0.1
 ```
 
