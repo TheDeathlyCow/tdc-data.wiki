@@ -27,9 +27,9 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 
 * [Use item](https://github.com/TheDeathlyCow/tdc-data/wiki/Use-Item-Trigger)
 * [Trigger Game Event](https://github.com/TheDeathlyCow/tdc-data/wiki/Game-Event-Trigger)
-* [Player Trigger Sculk Sensor](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Block-Trigger)
-* [Player Trigger Sculk Shrieker](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Block-Trigger)
-* [Player Alerts Warden](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Entity-Trigger)
+* [Player Trigger Sculk Sensor](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Sensor-Trigger)
+* [Player Trigger Sculk Shrieker](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Shrieker-Trigger)
+* [Player Alerts Warden](https://github.com/TheDeathlyCow/tdc-data/wiki/Alert-Warden-Trigger)
 
 ## Statistics
 
