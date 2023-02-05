@@ -12,13 +12,15 @@ tdcdata playanimation <target> <animation> <args>
 
 ## Animations
 
-### Jump
+### Swing
 
-Causes the target to jump
+Causes the target to swing the specified hand
 
 ```mcfunction
-tdcdata playanimation <target> jump
+tdcdata playanimation <target> swing <hand>
 ```
+
+* `hand`: Either `mainhand` or `offhand`. The hand to be swung.
 
 ### Hurt
 
