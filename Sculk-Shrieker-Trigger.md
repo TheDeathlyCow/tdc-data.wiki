@@ -1,6 +1,6 @@
 The Player Trigger Sculk Shrieker trigger is invoked whenever the player alerts any Sculk Shrieker.
 
-This advancement trigger is basically the same as the [Sculk Sensor trigger](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Sensor-Trigger), except its only for Sculk Shriekers.
+This advancement trigger is basically the same as the [Sculk Sensor trigger](https://github.com/TheDeathlyCow/tdc-data/wiki/Sculk-Sensor-Trigger), except this is only for Sculk Shriekers.
 
 # JSON Format
 
