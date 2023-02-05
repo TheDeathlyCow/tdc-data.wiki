@@ -26,3 +26,8 @@ Example predicates:
     }
 }
 ```
+
+# Examples
+
+The Game Event predicate is used by the various game event and sculk vibration advancement triggers. Examples can be found in the example datapack:
+https://github.com/TheDeathlyCow/tdc-data/tree/master/docs/example/ExampleDatapack/data/example/advancements/vibrations_example
