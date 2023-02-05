@@ -29,7 +29,7 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 
 ## Statistics
 
-* [Use Item]()
+* [Use Item](https://github.com/TheDeathlyCow/tdc-data/wiki/Use-Item-Trigger)
 * [Use Block]()
 * [Use Entity]()
 * [Attack Block]()
