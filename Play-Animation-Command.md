@@ -32,7 +32,7 @@ Causes the target to play their hurt animation
 tdcdata playanimation <target> hurt
 ```
 
-Returns `0` if the target could play a hurt sound, else returns `1`.
+Returns `1` if the target could play a hurt sound, else returns `0`.
 
 ### Jump
 
