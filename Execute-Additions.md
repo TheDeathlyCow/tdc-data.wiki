@@ -29,7 +29,7 @@ Adds a new condition to the `if` parameter of `/execute`. Allows the command to 
 execute (if|unless) tdcdata.inpose <target> <pose>
 ```
 
-The `pose` is an enum, and refers to the pose the entity is currently in, such as `standing`, `sleeping`, or `crouching`.
+The `pose` is an enum, and refers to the pose to check that the entity is currently in, such as `standing`, `sleeping`, or `crouching`.
 
 # Execute if item
 Adds a new condition to the `if` parameter of `/execute`. Allows the command to check if an item stored in a block or entity matches a given item predicate.
