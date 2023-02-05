@@ -12,9 +12,11 @@ It has three optional conditions:
 
 ## Hand Predicate
 
-The Hand Predicate is a custom predicate unique to this advancement trigger. It can either be a string or a compound. If it is a compound, the only field is a string called `hand`. The value of the string can be either `main_hand` or `off_hand`, case insensitive. 
+The Hand Predicate is a custom predicate unique to this advancement trigger. It can either be a string or a compound. If it is a compound, the only field is a string called `hand`. The value of the string can be either `main_hand` or `off_hand`, case insensitive. If not present or `null`, then the hand predicate accepts any hand. 
 
 ### Example
+
+Entry in example datapack: https://github.com/TheDeathlyCow/tdc-data/blob/master/docs/example/ExampleDatapack/data/example/advancements/use_item_example/use_golden_carrot_in_offhand.json
 
 ```json
 {
