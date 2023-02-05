@@ -42,7 +42,6 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 ## Data-Types
 
 * [Item Base Attribute Modifiers](https://github.com/TheDeathlyCow/tdc-data/wiki/Item-Attribute-Modifiers)
-* [Item Predicates]()
 
 # Extensions to Vanilla Features
 
