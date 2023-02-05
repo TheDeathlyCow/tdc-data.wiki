@@ -2,7 +2,7 @@ Item Attribute Modifiers are a datapack category that can be used to specify att
 
 # JSON Format
 
-Item Attribute Modifiers are specified by datapacks in the directory `[namespace]/tdcdata/item_attribute_modifiers/`.
+Item Attribute Modifiers are specified by datapacks in the directory `data/[namespace]/tdcdata/item_attribute_modifiers/`.
 
 This goes without saying, but it is strongly recommended you understand how attributes and attribute modifiers work before attempting to add these modifiers. Especially how the UUID works. The Minecraft Wiki is a useful starting point if you don't understand them already: https://minecraft.fandom.com/wiki/Attribute
 
