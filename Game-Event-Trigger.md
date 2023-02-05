@@ -6,7 +6,7 @@ The `trigger` field of the advancement criterion should be set to `tdcdata:playe
 
 It has two optional conditions:
 
-* `player`: A standard player predicate, common to all triggers. The player that used the item.
+* `player`: A standard player predicate, common to all triggers. The player that triggered the event.
 * `event`: A [Game Event Predicate](https://github.com/TheDeathlyCow/tdc-data/wiki/Game-Event-Predicate). The event that the player triggered.
 
 # Example
