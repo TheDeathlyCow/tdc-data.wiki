@@ -14,7 +14,7 @@ tdcdata playanimation <target> <animation> <args>
 
 ### Set Pose
 
-Sets the Entity into a particular pose.
+Sets the Entity into a particular pose. Fails if the `target` is a player.
 
 ```mcfunction
 tdcdata playanimation <target> setpose <pose>
