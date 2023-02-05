@@ -9,7 +9,7 @@ The `trigger` field of the advancement criterion should be set to `tdcdata:playe
 It has three optional conditions:
 
 * `player`: A standard player predicate, common to all triggers. The player that triggered the event.
-* `event`: A [Game Event Predicate](https://github.com/TheDeathlyCow/tdc-data/wiki/Game-Event-Predicate), in the same format as is commonly used in vanilla. The game event that the player triggered. 
+* `event`: A [Game Event Predicate](https://github.com/TheDeathlyCow/tdc-data/wiki/Game-Event-Predicate). The game event that the player triggered. 
 * `listener`: A standard entity predicate, of the same format commonly used in vanilla advancements. The Warden entity that was alerted.
 
 ### Example
