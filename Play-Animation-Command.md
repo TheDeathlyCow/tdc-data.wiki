@@ -22,7 +22,7 @@ tdcdata playanimation <target> setpose <pose>
 
 * `pose`: Enum, the pose to set.
 
-Caution: This can cause some whacky effects for entities. It is probably best to set an entity's pose to `standing` before setting it to something else. However, some effects cannot be reversed. Example: setting a Warden to Dig will cause it to remain in that state forever, regardless of what its pose technically is.
+Caution: This can cause some whacky effects for entities. It is probably best to set an entity's pose to `standing` before setting it to something else. However, some effects cannot be reversed. Example: setting a Warden to Dig will cause it to appear buried forever, regardless of what its pose technically is.
 
 Returns the ordinal of the pose.
 
