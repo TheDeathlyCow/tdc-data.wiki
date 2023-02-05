@@ -54,4 +54,4 @@ tdcdata playanimation <target> warn [<state>]
 
 * `state`: Boolean. Whether to start or stop warning.
 
-Returns `0` if the `state` was `false`, and `1` if the `state` was `true`.
+Returns `0` if the state was `false`, and `1` if the state was `true`.
