@@ -4,6 +4,10 @@ such as commands, predicates, and more!
 
 The namespace / modid of this mod is `tdcdata`. 
 
+# Examples
+
+An example datapack is available for reference [here](https://github.com/TheDeathlyCow/tdc-data/tree/master/docs/example).
+
 # New Things
 
 ## Item groups
