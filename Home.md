@@ -33,11 +33,7 @@ Note that all new commands are now sub-commands of `/tdcdata`. Prior to 0.2.0, c
 
 ## Statistics
 
-* [Use Item](https://github.com/TheDeathlyCow/tdc-data/wiki/Custom-Stats#Use-Item)
-* [Use Block]()
-* [Use Entity]()
-* [Attack Block]()
-* [Attack Entity]()
+All custom statistics are listed on the [Custom Statistics](https://github.com/TheDeathlyCow/tdc-data/wiki/Custom-Stats) page.
 
 ## Data-Types
 
