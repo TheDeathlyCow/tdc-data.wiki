@@ -32,7 +32,7 @@ Causes the target to play their hurt animation
 tdcdata playanimation <target> hurt
 ```
 
-Returns 0 if the target could play a hurt sound, else returns 1.
+Returns `0` if the target could play a hurt sound, else returns `1`.
 
 ### Jump
 
@@ -42,7 +42,7 @@ Causes the target to jump
 tdcdata playanimation <target> jump
 ```
 
-Returns 0.
+Returns `0`.
 
 ### Warn
 
@@ -54,4 +54,4 @@ tdcdata playanimation <target> warn [<state>]
 
 * `state`: Boolean. Whether to start or stop warning.
 
-Returns 0 if the `state` was false, and 1 if the `state` was true.
+Returns `0` if the `state` was `false`, and `1` if the `state` was `true`.
