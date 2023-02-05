@@ -22,6 +22,8 @@ tdcdata playanimation <target> swing <hand>
 
 * `hand`: Either `mainhand` or `offhand`. The hand to be swung.
 
+Returns `0` if the main hand was swung, and `1` if the off-hand was swung.
+
 ### Hurt
 
 Causes the target to play their hurt animation
@@ -30,6 +32,8 @@ Causes the target to play their hurt animation
 tdcdata playanimation <target> hurt
 ```
 
+Returns 0 if the target could play a hurt sound, else returns 1.
+
 ### Jump
 
 Causes the target to jump
@@ -37,6 +41,8 @@ Causes the target to jump
 ```mcfunction
 tdcdata playanimation <target> jump
 ```
+
+Returns 0.
 
 ### Warn
 
@@ -48,13 +54,4 @@ tdcdata playanimation <target> warn [<state>]
 
 * `state`: Boolean. Whether to start or stop warning.
 
-# Output
-
-The command returns a different value for each animation. 
-The values returned are as follows:
-
-* 0: Swing
-* 1: Hurt
-* 2: Jump
-* 3: Warn
-
+Returns 0 if the `state` was false, and 1 if the `state` was true.
