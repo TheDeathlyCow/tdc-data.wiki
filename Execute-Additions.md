@@ -19,6 +19,18 @@ execture store (result|success) tdcdata.attribute <target> <attribute> modifier 
 * `uuid`: UUID. The ID of the attribute modifier.
 * `name`: String. The name of the attribute modifier
 
+# Execute if InPose
+
+Adds a new condition to the `if` parameter of `/execute`. Allows the command to check if an entity is in a particular pose. Goes well with [/playanimation](https://github.com/TheDeathlyCow/tdc-data/wiki/Play-Animation-Command).
+
+## Syntax
+
+```mcfunction
+execute (if|unless) tdcdata.inpose <target> <pose>
+```
+
+The `pose` is an enum, and refers to the pose the entity is currently in, such as `standing`, `sleeping`, or `crouching`.
+
 # Execute if item
 Adds a new condition to the `if` parameter of `/execute`. Allows the command to check if an item stored in a block or entity matches a given item predicate.
 
